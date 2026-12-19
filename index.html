@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>p10_grid-design-to-publish</title>
+
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      margin: 0;
+      font-family: "Inter", Helvetica, Arial, sans-serif;
+      justify-content: center;
+      align-items: center;
+      background-color: #E5E5E5;   
+    }
+
+    .lienzo {
+      width: 595px;
+      height: 842px;
+      box-sizing: border-box;      
+      padding: 50px 62px 0 62px;   
+      background-color: #FFFFFF;
+
+      /* --- LA RETÍCULA --- */
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);           
+      grid-template-rows: 50px 200px 200px 200px;      
+      column-gap: 25px;                                
+      row-gap: 25px;                                   
+    }
+
+    
+    .reticula {
+      background-image: repeating-linear-gradient(to right,
+                          rgba(255, 0, 0, 0.1) 0px 99px,
+                          transparent 99px 124px);
+      background-origin: content-box;
+      background-clip: content-box;
+    }
+
+    .titulo {
+      grid-column: 1 / 3;   
+      grid-row: 1;
+      max-width: 180px;      
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 15px;
+    }
+
+    .texto {
+      margin: 0;
+      font-size: 12px;
+      line-height: 15px;
+    }
+
+    .texto-1      { grid-column: 1 / 3; grid-row: 2; }   
+    .texto-2      { grid-column: 1;     grid-row: 3; }   
+    .texto-3      { grid-column: 2;     grid-row: 3; }  
+    .texto-4      { grid-column: 1 / 3; grid-row: 4; }  
+
+    .foto {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;     
+      display: block;
+    }
+
+    .foto-1       { grid-column: 3 / 5; grid-row: 2; }   
+    .foto-2       { grid-column: 3;     grid-row: 3; }   
+    .foto-3       { grid-column: 4;     grid-row: 3; }   
+    .foto-4       { grid-column: 3 / 5; grid-row: 4; }  
+  </style>
+</head>
+<body>
+
+  <div class="lienzo">
+
+    <h1 class="titulo"><em>Sistemas de retículas</em> de Josef Müller-Brockmann</h1>
+
+    <p class="texto texto-1">Lorem ipsum dolor sit amet consectetur. Pulvinar est molestie sit lobortis quam velit cras id lectus. Et praesent at blandit sollicitudin accumsan magna feugiat. Mauris lacus pulvinar praesent parturient mauris vel eget feugiat arcu. Ullamcorper gravida vitae lacus venenatis sed. Lorem ipsum dolor sit amet consectetur. Pulvinar est molestie sit lobortis quam velit cras id lectus. Et praesent at blandit sollicitudin accumsan magna feugiat.Pulvinar est molestie sit.</p>
+
+    <img class="foto foto-1" src="img/edificio-curvo.jpg" alt="Edificio de fachada ondulada">
+
+    <p class="texto texto-2">Lorem ipsum dolor sit amet consectetur. Sed imperdiet rutrum molestie blandit penatibus purus condimentum vestibulum commodo. Neque felis ornare sagittis nascetur vulputate.</p>
+
+    <p class="texto texto-3">Lorem ipsum dolor sit amet consectetur. Sed imperdiet rutrum molestie blandit penatibus purus condimentum vestibulum commodo. Neque felis ornare sagittis nascetur vulputate.</p>
+
+    <img class="foto foto-2" src="img/edificio-balcones.jpg" alt="Edificio con balcones en voladizo">
+    <img class="foto foto-3" src="img/fachada-patron.jpg" alt="Fachada con ventanas repetidas">
+
+    <p class="texto texto-4">Lorem ipsum dolor sit amet consectetur. Pulvinar est molestie sit lobortis quam velit cras id lectus. Et praesent at blandit sollicitudin accumsan magna feugiat. Mauris lacus pulvinar praesent parturient mauris vel eget feugiat arcu. Ullamcorper gravida vitae lacus venenatis sed. Lorem ipsum dolor sit amet consectetur. Pulvinar est molestie sit lobortis quam velit cras id lectus. Et praesent at blandit sollicitudin accumsan magna feugiat.Pulvinar est molestie sit.</p>
+
+    <img class="foto foto-4" src="img/edificio-escalonado.jpg" alt="Edificio escalonado con ventanas en arco">
+
+  </div>
+
+</body>
+</html>
